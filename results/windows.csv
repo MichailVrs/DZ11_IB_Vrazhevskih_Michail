@@ -1,0 +1,36 @@
+﻿TimeLocal,ComputerName,RecordNumber,user,Process_Name,New_Process_Name,Logon_Type,Impersonation_Level,Source_Network_Address,EventID,Process,Reason
+2016-08-28 22:02:17,we8670srv.waynecorpinc.local,530488,we8670srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,,4703,TiWorker.exe,Изменение привилегий токена
+2016-08-28 22:02:17,we7887srv.waynecorpinc.local,542497,we7887srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,,4703,TiWorker.exe,Изменение привилегий токена
+2016-08-28 22:02:17,we8018srv.waynecorpinc.local,544952,we8018srv$,C:\Windows\System32\svchost.exe,,,,,4703,svchost.exe,Изменение привилегий токена
+2016-08-28 22:02:17,we7075srv.waynecorpinc.local,529551,we7075srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,,4703,TiWorker.exe,Изменение привилегий токена
+2016-08-28 22:02:17,we4837srv.waynecorpinc.local,543971,we4837srv$,C:\Windows\System32\svchost.exe,,,,,4703,svchost.exe,Изменение привилегий токена
+2016-08-28 22:02:17,we4404srv.waynecorpinc.local,16956,we4404srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-regmon.exe,,,,,4689,splunk-regmon.exe,
+2016-08-28 22:02:17,we8460srv.waynecorpinc.local,525118,Lara.Culbreth,C:\Windows\System32\cleanmgr.exe,,,,,4656,cleanmgr.exe,
+2016-08-28 22:02:17,we6867srv.waynecorpinc.local,521535,we6867srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-MonitorNoHandle.exe,,,,,4689,splunk-MonitorNoHandle.exe,
+2016-08-28 22:02:17,we5364srv.waynecorpinc.local,25176,we5364srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe,,,,,4689,splunk-powershell.exe,
+2016-08-28 22:02:17,we1159srv.waynecorpinc.local,531483,we1159srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,,4703,TiWorker.exe,Изменение привилегий токена
+2016-08-28 22:02:17,we8382srv.waynecorpinc.local,49145,we8382srv$,-,,3,Impersonation,fe80::a971:d247:426d:612c,4624,,
+2016-08-28 22:02:17,we8153srv.waynecorpinc.local,515361,we8153srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,,,,,4689,splunk-winprintmon.exe,
+2016-08-28 22:02:17,we3134srv.waynecorpinc.local,33975,we3134srv$,,C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe,,,,4688,splunk-admon.exe,
+2016-08-28 22:02:18,we9390srv.waynecorpinc.local,533823,we9390srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,,4703,TiWorker.exe,Изменение привилегий токена
+2016-08-28 22:02:18,we2813srv.waynecorpinc.local,25626,we2813srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe,,,,,4689,splunk-admon.exe,
+2016-08-28 22:02:18,we6908srv.waynecorpinc.local,545225,we6908srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,,,,,4689,splunk-winprintmon.exe,
+2016-08-28 22:02:18,we2419srv.waynecorpinc.local,18754,we2419srv$,,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,,,,4688,splunk-winprintmon.exe,
+2016-08-28 22:02:18,we4664srv.waynecorpinc.local,40999,we4664srv$,-,,3,Impersonation,fe80::a971:d247:426d:612c,4624,,
+2016-08-28 22:02:18,we9054srv.waynecorpinc.local,36367,we9054srv$,,C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe,,,,4688,splunk-powershell.exe,
+2016-08-28 22:02:19,we6406srv.waynecorpinc.local,16383,we6406srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe,,,,,4689,splunk-powershell.exe,
+2016-08-28 22:02:19,we8592srv.waynecorpinc.local,518754,-,,C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe,,,,4688,splunk-admon.exe,
+2016-08-28 22:02:19,we8229srv.waynecorpinc.local,519520,-,,C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe,,,,4688,splunk-admon.exe,
+2016-08-28 22:02:19,we7006srv.waynecorpinc.local,30432,we7006srv$,,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,,,,4688,splunk-winprintmon.exe,
+2016-08-28 22:02:19,we5156srv.waynecorpinc.local,517128,we5156srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe,,,,,4689,splunk-powershell.exe,
+2016-08-28 22:02:19,we9390srv.waynecorpinc.local,529078,we9390srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,,4703,TiWorker.exe,Изменение привилегий токена
+2016-08-28 22:02:20,we3652srv.waynecorpinc.local,25219,we3652srv$,,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,,,,4688,splunk-winprintmon.exe,
+2016-08-28 22:02:20,we1662srv.waynecorpinc.local,530569,we1662srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,,4703,TiWorker.exe,Изменение привилегий токена
+2016-08-28 22:02:20,we5689srv.waynecorpinc.local,514700,-,,C:\Program Files\SplunkUniversalForwarder\bin\splunk-MonitorNoHandle.exe,,,,4688,splunk-MonitorNoHandle.exe,
+2016-08-28 22:02:20,we7127srv.waynecorpinc.local,23303,we7127srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe,,,,,4689,splunk-powershell.exe,
+2016-08-28 22:02:20,we9269srv.waynecorpinc.local,527744,we9269srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,,4703,TiWorker.exe,Изменение привилегий токена
+2016-08-28 22:02:20,we3997srv.waynecorpinc.local,529077,we3997srv$,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe,,,,,4703,TiWorker.exe,Изменение привилегий токена
+2016-08-28 22:02:20,we5878srv.waynecorpinc.local,544375,we5878srv$,C:\Windows\System32\svchost.exe,,,,,4703,svchost.exe,Изменение привилегий токена
+2016-08-28 22:02:20,we9028srv.waynecorpinc.local,34633,we9028srv$,-,,3,Delegation,fe80::a971:d247:426d:612c,4624,,Сетевой вход с делегированием
+2016-08-28 22:02:21,we3436srv.waynecorpinc.local,13605,we3436srv$,,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,,,,4688,splunk-winprintmon.exe,
+2016-08-28 22:02:21,we1159srv.waynecorpinc.local,519433,we1159srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-regmon.exe,,,,,4689,splunk-regmon.exe,

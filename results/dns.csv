@@ -1,0 +1,4 @@
+﻿TimeLocal,ComputerName,RecordNumber,QueryName,ClientIP,QueryType,ResponseCode,Frequency,Length,Long,Mixed,C2,Reason
+2016-08-29 10:15:01,we3436srv.waynecorpinc.local,50001,google.com,192.168.1.25,A,NOERROR,1,10,False,False,False,
+2016-08-29 10:17:12,wkstn01.waynecorpinc.local,50002,ajd92jd9d.com,192.168.1.77,A,NOERROR,1,13,False,True,False,Сочетание букв и цифр
+2016-08-29 10:20:30,wkstn02.waynecorpinc.local,50003,c2.maliciousdomain.com,192.168.1.88,A,NOERROR,1,22,False,False,True,Метка c2 в поддомене
